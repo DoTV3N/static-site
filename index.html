@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DoTV3N — Home</title>
+  <meta name="description" content="A simple static website ready for Git deployment.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="nav__brand" href="index.html">DoTV3N</a>
+      <ul class="nav__links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>Hello, I'm DoTV3N</h1>
+      <p class="hero__subtitle">A clean, static website built with plain HTML, CSS, and JavaScript — ready to ship via Git.</p>
+      <a class="btn" href="about.html">Learn more</a>
+    </section>
+
+    <section class="features container">
+      <article class="card">
+        <h2>Static &amp; Fast</h2>
+        <p>No backend required. This site runs anywhere static files are served, including Hostinger web hosting via Git.</p>
+      </article>
+      <article class="card">
+        <h2>Responsive</h2>
+        <p>Layout adapts to any screen size using modern CSS with a mobile-first approach.</p>
+      </article>
+      <article class="card">
+        <h2>Git Deployable</h2>
+        <p>Structured for straightforward Git integration and continuous deployment from a repository.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> DoTV3N. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
